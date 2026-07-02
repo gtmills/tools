@@ -1,0 +1,8 @@
+# Credentials — never push this
+secrets.py
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
